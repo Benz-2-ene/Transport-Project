@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "J'Ride",
+    "slug": "jride",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mbconnect.jride",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "J’Ride uses your location to find drivers and share your live position with your rider while you drive."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A1A3F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mbconnect.jride",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "J’Ride uses your location to find drivers and share your live position while you drive."
+        }
+      ]
+    ],
+    "scheme": "jride"
+  }
+}

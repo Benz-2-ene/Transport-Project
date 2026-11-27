@@ -1,3 +1,6 @@
-import { RideExperience } from '../components/ride-experience';
+import { AppShell } from '../components/app-shell';
+import { UserHome } from '../components/user/user-home';
 
-export default function Home() { return <RideExperience />; }
+export default function Home() {
+  return <AppShell><UserHome /></AppShell>;
+}
